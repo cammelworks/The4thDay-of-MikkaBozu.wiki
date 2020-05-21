@@ -19,5 +19,6 @@
 また、**タイムキーピング**についても毎回メンバー全員で１つのことに取り組む時間を確認します
 
 ## その他
-- Super Mini Mini LT : 前回のファシリテーターが**3分程度**の雑談をします(チーム内での交流が目的)
+- Super Mini Mini LT : 前回のファシリテーターが**3分程度**の雑談をします
+                       (チーム内での交流が目的)
 - 議事録 : [リンクはコチラ](https://drive.google.com/drive/u/1/folders/1FYZhly38L0DEXk3h-BzB3l6Fk_dKlt1p)
