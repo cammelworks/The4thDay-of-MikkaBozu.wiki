@@ -1,8 +1,8 @@
 # 目次
- - [スプリント](# スプリント)
- - [Issues](# Issues)
- - [branch](# branch)
- - [PR(Pull Request)](# PR(Pull Request)) 
+ - [スプリント](#スプリント)
+ - [Issues](#Issues)
+ - [branch](#branch)
+ - [PR(Pull Request)](#PR-(Pull-Request)) 
 
 # スプリント
 「三日坊主の四日目」における1スプリントは**1週間**です
