@@ -24,11 +24,11 @@ Projectsの項目で[Kanban](https://github.com/cammelworks/The4thDay-of-MikkaBo
 # branch
 - `master` : リリースされた状態のブランチです。**開発では触りません**
 - `develop` : 開発ブランチです。ベースはこのブランチになります。
-- `dev/{update-name}` : 各作業を行うブランチです。(例：`dev/modify-UI`)
+- `develop_{update-name}` : 各作業を行うブランチです。(例：`develop_modify-UI`)
   
   単語は`-(ハイフン)`で区切ります。
   
-  追加でブランチを派生させる場合は、`dev/{update1-name}/{update2-name}`とします。(例：`dev/modify-UI/change-color`)
+  追加でブランチを派生させる場合は、`develop_{update1-name}_{update2-name}`とします。(例：`develop_modify-UI_change-color`)
 
 - `fix/{bug-name}` : バグ修正を行う際のブランチです。
 
@@ -39,9 +39,9 @@ Projectsの項目で[Kanban](https://github.com/cammelworks/The4thDay-of-MikkaBo
   
 `git commit --allow-empty` で空コミットを打ち、
   
-`git push -u origin {dev/update-name}` で空コミットをGitHubのリモートリポジトリにpushします。
+`git push -u origin {develop_update-name}` で空コミットをGitHubのリモートリポジトリにpushします。
 
-※`-u`オプションは省略しても良いですが、省略した場合、pushの度に`git push origin {dev/update-name}`と指定する必要があります
+※`-u`オプションは省略しても良いですが、省略した場合、pushの度に`git push origin {develop_update-name}`と指定する必要があります
 
 作成されたブランチから[PRのテンプレート](https://github.com/cammelworks/The4thDay-of-MikkaBozu/blob/master/.github/PULL_REQUEST_TEMPLATE.md)を元にPRを作成します。
 
