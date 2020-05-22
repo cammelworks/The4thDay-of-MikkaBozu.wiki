@@ -18,7 +18,7 @@
     タスクはより詳細で具体的であることがのぞまれます。
   - モック画像 : システムの構成やUIの構成を簡単に示す画像を追加します。 
 
-Projectsの項目で[Kanban](https://github.com/cammelworks/The4thDay-of-MikkaBozu/projects/1)と紐付けます
+Projectsの項目で[Kanban](https://github.com/cammelworks/The4thDay-of-MikkaBozu/projects/1)を選ぶのを忘れずに！
 
 ---
 # branch
@@ -49,7 +49,7 @@ Projectsの項目で[Kanban](https://github.com/cammelworks/The4thDay-of-MikkaBo
 PRに紐づくバックログアイテムのIssue番号を記載します。PRの作成者、テスターを`@{github-id}`で記入します。
 
 テスターは
-- **ペアプロ**の場合、他のペアプロチームのメンバー2名
+- **ペアプロ**の場合、ペアプロをした人以外のメンバーから2名
 - **モブプロ**の場合、ペアプロに参加できなかったメンバーを優先して2名
 
 指名します。
