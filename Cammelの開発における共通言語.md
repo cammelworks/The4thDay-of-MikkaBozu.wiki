@@ -20,6 +20,14 @@
 
 Projectsの項目で[Kanban](https://github.com/cammelworks/The4thDay-of-MikkaBozu/projects/1)を選ぶのを忘れずに！
 
+## タグ
+  - `documentaion` : Flutterの知見を共有するIssue
+  - `bug` : アプリケーションに対する致命的な問題を示すIssue
+  
+    Closeした後は[Bug Logs🐛](https://github.com/cammelworks/The4thDay-of-MikkaBozu/wiki/Bug-Logs%F0%9F%90%9B)へ
+  - `enhancement` : このアプリをよりよくするためのIssue バックログアイテムよりは優先度低め
+  - `hotfix` : とりあえずの実装で済ませているものに対するIssue
+
 ---
 # branch
 - `master` : リリースされた状態のブランチです。**開発では触りません**
