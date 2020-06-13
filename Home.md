@@ -8,4 +8,4 @@ branchの切り方、PRと使い方とか諸々→[Cammelにおける開発の�
 
 詰まったときの解決策ここにあるかも...??→[Bug Logs🐛](https://github.com/cammelworks/The4thDay-of-MikkaBozu/wiki/Bug-Logs%F0%9F%90%9B)
 
-命名ダイジ→[命名規則]()
+命名ダイジ→[命名規則](https://github.com/cammelworks/The4thDay-of-MikkaBozu/wiki/%E5%91%BD%E5%90%8D%E8%A6%8F%E5%89%87)
