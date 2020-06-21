@@ -3,7 +3,7 @@
  - [Issues](#Issues)
  - [branch](#branch)
  - [PR(Pull Request)](#prPull-Request) 
-
+ - [ディレクトリ構成](#ディレクトリ構成)
 # スプリント
 「三日坊主の四日目」における1スプリントは**1週間**です
 
@@ -39,12 +39,8 @@ Projectsの項目で[Kanban](https://github.com/cammelworks/The4thDay-of-MikkaBo
   追加でブランチを派生させる場合は、`develop_{update1-name}_{update2-name}`とします。(例：`develop_modify-UI_change-color`)
 
 - `fix_{bug-name}` : バグ修正を行う際のブランチです。
-
-```
-❗️まだ合意は取れてません❗️
 - `hotfix_#(IssueNumber)` : hotfixに関する作業ブランチです。
 - `enhancement_#(IssueNumber)` : enhancementに関する作業ブランチです。
-```
 
 ---
 
@@ -92,3 +88,24 @@ Approveやコードへのコメントは**Files changed**の項目から追加�
 マージしたことはSlackで報告しましょう。
 
 ---
+
+# ディレクトリ構成
+```
+lib
+├── Pages
+│   ├── [HogeFuga]Page            // ページはそのページ名のディレクトリ(フォルダ)直下
+│   │   ├── [hoge]_scren.dart     // ページに表示するWidget(部品)を書くファイル
+│   │   └── [hoge_fuga]_page.dart // 表示するページのファイル(これが本体)
+│   └── MyPage
+│       ├── SideMenu
+│       │   └── sidemenu.dart
+│       ├── home_manager.dart
+│       ├── record_form.dart      // Widget単体のときはそのWidget名(ここではform)
+│       ├── records_screen.dart
+│       ├── signin_screen.dart
+│       ├── signout_button.dart   // ここではbutton
+│       ├── teams_dropdownbutton.dart
+│       ├── teams_screen.dart
+│       └── to_teampage_button.dart
+└── main.dart
+```
