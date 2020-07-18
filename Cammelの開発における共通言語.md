@@ -38,7 +38,7 @@ Projectsの項目で[Kanban](https://github.com/cammelworks/The4thDay-of-MikkaBo
   
   追加でブランチを派生させる場合は、`develop_{update1-name}_{update2-name}`とします。(例：`develop_modify-UI_change-color`)
 
-- `fix_{bug-name}` : バグ修正を行う際のブランチです。
+- `fix_#{IssueNumber}` : バグ修正を行う際のブランチです。
 - `hotfix_#(IssueNumber)` : hotfixに関する作業ブランチです。
 - `enhancement_#(IssueNumber)` : enhancementに関する作業ブランチです。
 
