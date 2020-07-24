@@ -27,6 +27,7 @@ Projectsの項目で[Kanban](https://github.com/cammelworks/The4thDay-of-MikkaBo
     Closeした後は[Bug Logs🐛](https://github.com/cammelworks/The4thDay-of-MikkaBozu/wiki/Bug-Logs%F0%9F%90%9B)へ
   - `enhancement` : このアプリをよりよくするためのIssue バックログアイテムよりは優先度低め
   - `hotfix` : とりあえずの実装で済ませているものに対するIssue
+  - `release` : リリース関連のIssue
 
 ---
 # branch
@@ -41,6 +42,7 @@ Projectsの項目で[Kanban](https://github.com/cammelworks/The4thDay-of-MikkaBo
 - `fix_#{IssueNumber}` : バグ修正を行う際のブランチです。
 - `hotfix_#(IssueNumber)` : hotfixに関する作業ブランチです。
 - `enhancement_#(IssueNumber)` : enhancementに関する作業ブランチです。
+- `release_{Discription}` : リリース用の作業ブランチです。
 
 ---
 
