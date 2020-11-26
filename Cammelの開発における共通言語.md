@@ -33,7 +33,7 @@ Projectsの項目で[Kanban](https://github.com/cammelworks/The4thDay-of-MikkaBo
 # branch
 - `master` : リリースされた状態のブランチです。**開発では触りません**
 - `develop` : 開発ブランチです。ベースはこのブランチになります。
-- `develop_{update-name}` : 各作業を行うブランチです。(例：`develop_modify-UI`)
+- `develop_#{IssueNumber}_{update-name}` : 各作業を行うブランチです。(例：`develop_modify-UI`)
   
   単語は`-(ハイフン)`で区切ります。
   
