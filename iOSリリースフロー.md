@@ -13,5 +13,8 @@
 ![](https://user-images.githubusercontent.com/40158101/104709190-f6dc2980-5761-11eb-91f8-e2863fe97125.png)
 loginはCammelのAppleAccountで
 4. `Product > Archive`でビルドをアーカイブする(結構時間かかる)
+5. うまくいけばこの画面からアーカイブしたVersionを`Distribute App`で、そこからは基本`Next`でOK
+   ログインしろとか、AppStoreにあげるか??とか聞かれる
+![](https://user-images.githubusercontent.com/40158101/104710571-93eb9200-5763-11eb-90da-0822e7d23d09.png)
 
 参考Issue #112
