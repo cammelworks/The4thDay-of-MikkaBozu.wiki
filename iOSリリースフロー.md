@@ -5,7 +5,7 @@
 4. AndroidStudioで**実機ビルド**
 ![](https://user-images.githubusercontent.com/40158101/104707320-964bed00-575f-11eb-85b7-eba631e45fbc.png)
 
-# XCodeでの操作
+# Xcodeでの操作
 1. `ios/*.xcworkspace`を開く
 2. `General`ウィンドウを更新
 ![](https://user-images.githubusercontent.com/40158101/104708762-71f11000-5761-11eb-99ee-6abd67bb82fb.png)
