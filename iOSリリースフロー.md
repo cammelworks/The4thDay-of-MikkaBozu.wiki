@@ -12,6 +12,6 @@
 3. `Signing & Capabilities`ウィンドウを更新
 ![](https://user-images.githubusercontent.com/40158101/104709190-f6dc2980-5761-11eb-91f8-e2863fe97125.png)
 loginはCammelのAppleAccountで
-4. `Product > Archive`でビルドをアーカイブする
+4. `Product > Archive`でビルドをアーカイブする(結構時間かかる)
 
 参考Issue #112
